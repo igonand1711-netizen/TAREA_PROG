@@ -43,7 +43,7 @@ def main():
         else:
             print("Error: introduce A o P.")
 
-        print(f"Pendiente: {calculo}€ | Cobrado: {cobrado}€")
+        print(f"Pendiente: {calculo:.2f}€ | Cobrado: {cobrado:.2f}€")
         fin = input("F para terminar o ENTER para continuar: ").upper()
 
 if __name__ == "__main__":

@@ -23,9 +23,9 @@ def main():
 
                     datos_cliente[nif] = {}
 
-                    nombre:str = input("Nombre: ").title
+                    nombre:str = input("Nombre: ").title()
                     email:str = input("email: ")
-                    preferente:str = input("preferente (S o N): ").upper
+                    preferente:str = input("preferente (S o N): ").upper()
 
                     datos_cliente[nif] = nombre, email, preferente
 
@@ -36,9 +36,9 @@ def main():
                 if verificacion == "s":
                     datos_cliente[nif] = {}
 
-                    nombre:str = input("Nombre: ")
+                    nombre:str = input("Nombre: ").title()
                     email:str = input("email: ")
-                    preferente:str = input("preferente (s o n): ")
+                    preferente:str = input("preferente (s o n): ").upper()
 
                     datos_cliente[nif] = nombre, email, preferente
 
