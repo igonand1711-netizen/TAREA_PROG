@@ -15,7 +15,6 @@ def main():
     facturas: dict = {}
 
     while fin != "F":
-
         decision: str = input("A (Añadir importe) o P (Pagar importe): ").upper()
         factura: str = input("FXXX (ej. F001, F002...): ").upper()
         importe: float = float(input("Define el importe: "))
