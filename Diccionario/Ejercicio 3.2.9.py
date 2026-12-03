@@ -35,7 +35,7 @@ def main():
                 calculo -= importe
                 cobrado += importe
                 del facturas[factura]
-                
+
                 print(f"Factura {factura} pagada.")
             else:
                 print("Error: esa factura no está pendiente.")
@@ -46,7 +46,6 @@ def main():
         fin = input("F para terminar o ENTER para continuar: ").upper()
 
     print("Programa finalizado")
-
 
 if __name__ == "__main__":
     main()
