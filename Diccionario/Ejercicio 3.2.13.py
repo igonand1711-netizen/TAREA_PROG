@@ -5,7 +5,6 @@ def main():
 
     while fin != True:
         reserva:str = input("reservar / consultar / liberar;codigo;nombre (fin para terminar operacion): ").split(";")
-        
 
         operacion = reserva[0]
 
