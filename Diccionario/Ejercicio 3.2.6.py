@@ -15,21 +15,24 @@ def main():
 
     while campo != "fin":
         nombre:str = input("Nombre: ")
+
         ficha["nombre"] = nombre
 
         print(f"Despues de añadir nombre: {ficha}")
+
         edad:int = int(input("Edad: "))
 
         ficha["edad"] = edad
 
         print(f"Despues de añadir edad: {ficha}")
+
         ciudad:str = input("Ciudad: ")
 
         ficha["ciudad"] = ciudad
 
         print(f"Despues de añadir ciudad: {ficha}")
-        
-        campo = input("¿Quiere seguir?(fin para terminar): ")
+
+        campo = input("¿Quiere reescribir la ficha? (fin para terminar): ")
 
     print(f"Ficha final: {ficha}")
 
