@@ -19,6 +19,12 @@ def main():
         }
     }
 
+    alergia:str = input(": ").lower()
+
+    print(f"platos sin {alergia}: ")
+    for plato, ingredientes in menu.items():
+        if alergia not in ingredientes["ingredientes"]:
+            print(f"{plato}, {ingredientes["precio"]:.2f}€")
 
 
 if __name__ == "__main__":
