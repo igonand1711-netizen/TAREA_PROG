@@ -7,9 +7,26 @@ def main():
     fin:bool = False
 
     while fin != True:
-        reserva:str = input("entrada / salida / estado; sala;personas (fin para terminar): ").split(";")
+        entrada:str = input("entrada / salida / estado; sala;personas (fin para terminar): ").split(";")
 
-        operacion = reserva[0]
+        operacion = entrada[0]
+        sala = entrada[1]
+        limite = salas[sala]["limite"]
+        ocupacion = salas[sala]["ocupacion"]
+
+        if operacion == "entrada":
+            personas = entrada[3]
+            personas = int(personas)
+
+            if sala not in salas:
+                print("Aula no existente")
+            
+            else:
+                libres:int = limite - ocupacion
+
+                if ocupacion + personas > limite:
+                    print("No hay espacio suficiente")
+
 
 if __name__ == "__main__":
     main()
